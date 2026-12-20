@@ -36,16 +36,16 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.1.0",
-    "@deepseek-ai/dsh-agent": "^0.2.0-0 || ^0.2.1-0 || ^0.2.2-0 || ^0.3.0-rc.1"
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/dsh-agent": ">=0.2.0-0 <0.4.0-0 || ^0.3.0-0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-agent": "^0.3.0-rc.1",
+    "@deepseek-ai/cordis": "^4.2.1",
+    "@deepseek-ai/dsh-agent": "^0.3.0-rc.4",
     "typescript": "^5.9.3"
   },
   "engines": {
     "node": ">=20",
-    "dsh": "^0.2.0-0 || ^0.2.1-0 || ^0.2.2-0 || ^0.3.0-rc.1"
+    "dsh": ">=0.2.0-0 <0.4.0-0 || ^0.3.0-0"
   }
 }

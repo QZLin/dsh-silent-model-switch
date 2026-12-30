@@ -5,3 +5,4 @@
 {"kind":"event","at":"2026-12-30T13:03:04.575Z","event":{"type":"check.done","result":{"check":"web","outcome":"skipped","fingerprint":"","detail":"the plugin declares no dsh.client surface or preset"}}}
 {"kind":"event","at":"2026-12-30T13:03:04.590Z","event":{"type":"tree.inspected","changed":true,"files":2}}
 {"kind":"event","at":"2026-12-30T13:03:08.142Z","event":{"type":"proposal.published","proposal":{"branch":"dsh-migrate/proposal","headSha":"e973589391a0dc07139ace70430d4ffe5d1cc6ca","pullRequest":{"number":13,"url":"https://github.com/QZLin/dsh-silent-model-switch/pull/13"},"draft":false}}}
+{"kind":"event","at":"2026-12-30T13:03:12.906Z","event":{"type":"pull-request.closed","number":13,"merged":true}}
